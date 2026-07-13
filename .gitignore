@@ -1,0 +1,4 @@
+node_modules
+.env
+audit-config.json
+npm-debug.log
